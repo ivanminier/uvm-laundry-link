@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T04:33:35.114Z",
+  "checkedAt": "2026-12-04T05:41:45.516Z",
   "totalFeeds": 43,
   "checkedFeeds": 43,
   "directory": true,
@@ -131,8 +131,8 @@
       "expected": 8
     },
     "mcauley": {
-      "category": "full",
-      "reporting": 12,
+      "category": "partial",
+      "reporting": 11,
       "expected": 12
     },
     "mccann": {
