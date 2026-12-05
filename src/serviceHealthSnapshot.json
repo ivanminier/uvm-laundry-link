@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T05:41:45.516Z",
+  "checkedAt": "2026-12-05T13:58:01.950Z",
   "totalFeeds": 43,
   "checkedFeeds": 43,
   "directory": true,
@@ -61,8 +61,8 @@
       "expected": 14
     },
     "davis": {
-      "category": "none",
-      "reporting": 0,
+      "category": "full",
+      "reporting": 8,
       "expected": 8
     },
     "hamilton": {
