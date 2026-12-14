@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:40:56.341Z",
+  "checkedAt": "2026-12-14T21:56:11.067Z",
   "totalFeeds": 43,
   "checkedFeeds": 43,
   "directory": true,
@@ -16,8 +16,8 @@
       "expected": 11
     },
     "central_campus_3": {
-      "category": "none",
-      "reporting": 0,
+      "category": "full",
+      "reporting": 8,
       "expected": 8
     },
     "central_campus_4": {
@@ -131,8 +131,8 @@
       "expected": 8
     },
     "mcauley": {
-      "category": "partial",
-      "reporting": 11,
+      "category": "full",
+      "reporting": 12,
       "expected": 12
     },
     "mccann": {
@@ -161,8 +161,8 @@
       "expected": 4
     },
     "redstone": {
-      "category": "none",
-      "reporting": 0,
+      "category": "full",
+      "reporting": 4,
       "expected": 4
     },
     "richardson": {
