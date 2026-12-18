@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T11:25:03.824Z",
+  "checkedAt": "2026-12-18T10:55:03.710Z",
   "totalFeeds": 43,
   "checkedFeeds": 43,
   "directory": true,
@@ -16,8 +16,8 @@
       "expected": 11
     },
     "central_campus_3": {
-      "category": "partial",
-      "reporting": 7,
+      "category": "full",
+      "reporting": 8,
       "expected": 8
     },
     "central_campus_4": {
@@ -116,8 +116,8 @@
       "expected": 4
     },
     "lll_e110": {
-      "category": "full",
-      "reporting": 4,
+      "category": "none",
+      "reporting": 0,
       "expected": 4
     },
     "lll_e160": {
