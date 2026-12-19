@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T10:55:03.710Z",
+  "checkedAt": "2026-12-19T10:26:33.783Z",
   "totalFeeds": 43,
   "checkedFeeds": 43,
   "directory": true,
@@ -186,13 +186,13 @@
       "expected": 2
     },
     "cottage256": {
-      "category": "full",
-      "reporting": 4,
+      "category": "partial",
+      "reporting": 3,
       "expected": 4
     },
     "tupper": {
-      "category": "full",
-      "reporting": 8,
+      "category": "partial",
+      "reporting": 7,
       "expected": 8
     },
     "uheightsn1": {
